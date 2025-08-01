@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JaviTec - Soluciones Tecnológicas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center p-1">
+                        <img src="https://drive.google.com/uc?export=view&id=1I9DVCQXk6nwdFnyCUSpRMkXkKSHyT98p" alt="JaviTec Logo" class="w-full h-full object-contain">
+                    </div>
+                    <h1 class="text-2xl font-bold">JaviTec</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#inicio" class="hover:text-blue-200 transition-colors">Inicio</a>
+                    <a href="#servicios" class="hover:text-blue-200 transition-colors">Servicios</a>
+                    <a href="#nosotros" class="hover:text-blue-200 transition-colors">Nosotros</a>
+                    <a href="#contacto" class="hover:text-blue-200 transition-colors">Contacto</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
+                <a href="#inicio" class="block py-2 hover:text-blue-200">Inicio</a>
+                <a href="#servicios" class="block py-2 hover:text-blue-200">Servicios</a>
+                <a href="#nosotros" class="block py-2 hover:text-blue-200">Nosotros</a>
+                <a href="#contacto" class="block py-2 hover:text-blue-200">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-6">Especialistas en Sistemas Operativos</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">En JaviTec nos especializamos en instalación de sistemas operativos, activación de Windows y Office, instalación de drivers y programas, además de reseteo de impresoras. Damos nueva vida a tu computadora con servicios profesionales en Quito y Santo Domingo de los Tsáchilas.</p>
+            <button onclick="document.getElementById('contacto').scrollIntoView({behavior: 'smooth'})" class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors shadow-lg">
+                Comenzar Proyecto
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-white mb-4">Nuestros Servicios</h3>
+                <p class="text-white max-w-2xl mx-auto">Especialistas en instalación de sistemas operativos, activación de Windows y Office, instalación de drivers y programas, además de reseteo de impresoras. Servicios profesionales para tu PC.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">💿</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Instalación de Sistemas Operativos</h4>
+                    <p class="text-gray-600 mb-4">Instalación profesional de sistemas operativos Windows con configuración completa y optimización del rendimiento.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Windows 8.1, 10 y 11</li>
+                        <li>• Instalación limpia</li>
+                        <li>• Configuración inicial</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🔑</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Activación de Windows</h4>
+                    <p class="text-gray-600 mb-4">Activación legítima de Windows 8.1, 10 y 11 con licencias originales para garantizar el funcionamiento completo.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Windows 8.1, 10 y 11</li>
+                        <li>• Activación permanente</li>
+                        <li>• Licencias originales</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-orange-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">📄</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Activación de Office</h4>
+                    <p class="text-gray-600 mb-4">Activación completa de Microsoft Office para que puedas usar Word, Excel, PowerPoint y todas las aplicaciones.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Office 2016, 2019, 2021</li>
+                        <li>• Office 365</li>
+                        <li>• Activación permanente</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛡</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Instalación de Drivers y Programas</h4>
+                    <p class="text-gray-600 mb-4">Instalación completa de controladores y programas esenciales para que tu PC funcione perfectamente.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Drivers actualizados</li>
+                        <li>• Programas esenciales</li>
+                        <li>• Configuración optimizada</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🖨</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Reseteo de Impresoras</h4>
+                    <p class="text-gray-600 mb-4">Solucionamos problemas de impresoras mediante reseteo y configuración para que vuelvan a funcionar correctamente.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Reset de contadores</li>
+                        <li>• Configuración de red</li>
+                        <li>• Solución de errores</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛠</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Soporte Técnico Completo</h4>
+                    <p class="text-gray-600 mb-4">Ofrecemos soporte técnico integral para resolver cualquier problema con tu sistema operativo o programas.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Asistencia técnica</li>
+                        <li>• Resolución de problemas</li>
+                        <li>• Garantía de servicio</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="py-20 bg-gradient-to-l from-orange-400 via-pink-500 to-red-500">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-4xl font-bold text-white mb-6">Sobre JaviTec</h3>
+                    <p class="text-white mb-6 text-lg">Somos especialistas en sistemas operativos Windows con años de experiencia en instalaciones y activaciones. Nos dedicamos a dar nueva vida a tu computadora con servicios profesionales y confiables.</p>
+                    <p class="text-white mb-8">Nuestro compromiso es brindar un servicio de calidad, utilizando únicamente licencias originales y garantizando el correcto funcionamiento de tu sistema operativo Windows 8.1, 10 y 11.</p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-yellow-300 mb-2">200+</div>
+                            <div class="text-white">PCs Reparadas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-yellow-300 mb-2">100%</div>
+                            <div class="text-white">Activaciones Exitosas</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">¿Por qué elegir JaviTec?</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Experiencia Comprobada</h5>
+                                <p class="text-gray-600 text-sm">Años de experiencia en el desarrollo de soluciones tecnológicas exitosas.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Tecnología de Vanguardia</h5>
+                                <p class="text-gray-600 text-sm">Utilizamos las últimas tecnologías y mejores prácticas del mercado.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Soporte Personalizado</h5>
+                                <p class="text-gray-600 text-sm">Atención personalizada y soporte continuo para todos nuestros clientes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-gradient-to-br from-purple-600 via-blue-600 to-teal-500">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-white mb-4">Contáctanos</h3>
+                <p class="text-white max-w-2xl mx-auto">¿Tienes un proyecto en mente? Nos encantaría escuchar sobre tu idea y ayudarte a hacerla realidad.</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">Envíanos un mensaje</h4>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Nombre completo</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Tu nombre completo">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="tu@email.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Servicio de interés</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                                <option>Selecciona un servicio</option>
+                                <option>Instalación de Sistemas Operativos</option>
+                                <option>Activación de Windows</option>
+                                <option>Activación de Office</option>
+                                <option>Instalación de Drivers y Programas</option>
+                                <option>Reseteo de Impresoras</option>
+                                <option>Soporte Técnico Completo</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Mensaje</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full gradient-bg text-white py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity">
+                            Enviar Mensaje
+                        </button>
+                        
+                        <div id="formMessage" class="hidden p-4 rounded-lg text-center"></div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-6 text-white">Información de contacto</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📧</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Email</h5>
+                                    <p class="text-gray-200">contacto@javitec.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📱</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">WhatsApp</h5>
+                                    <p class="text-gray-200">0984086372</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📍</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Ubicación</h5>
+                                    <p class="text-gray-200">Quito y Santo Domingo de los Tsáchilas, Ecuador</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-purple-500 to-blue-600 p-8 rounded-xl text-white">
+                        <h4 class="text-xl font-semibold mb-4">¿Listo para comenzar?</h4>
+                        <p class="mb-6">Contáctanos por WhatsApp para una consulta gratuita y descubre cómo podemos ayudarte.</p>
+                        <div class="space-y-3">
+                            <a href="https://wa.me/593984086372?text=Hola%20JaviTec,%20me%20interesa%20conocer%20más%20sobre%20sus%20servicios" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors inline-flex items-center space-x-2">
+                                <span>📱</span>
+                                <span>Contactar por WhatsApp</span>
+                            </a>
+                            <button onclick="document.getElementById('contactForm').scrollIntoView({behavior: 'smooth'})" class="bg-white text-purple-600 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition-colors block w-full">
+                                O llenar formulario
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 via-purple-900 to-violet-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center p-1">
+                            <img src="https://drive.google.com/uc?export=view&id=1I9DVCQXk6nwdFnyCUSpRMkXkKSHyT98p" alt="JaviTec Logo" class="w-full h-full object-contain">
+                        </div>
+                        <h5 class="text-xl font-bold">JaviTec</h5>
+                    </div>
+                    <p class="text-gray-400">Transformando ideas en realidad digital con soluciones tecnológicas innovadoras.</p>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Servicios</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Instalación de SO</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Activación Windows</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Activación Office</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Reseteo Impresoras</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Contacto</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>contacto@javitec.com</li>
+                        <li>WhatsApp: 0984086372</li>
+                        <li>Quito y Santo Domingo, Ecuador</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 JaviTec. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu if open
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formMessage = document.getElementById('formMessage');
+            formMessage.className = 'p-4 rounded-lg text-center bg-green-100 text-green-800';
+            formMessage.textContent = '¡Mensaje enviado exitosamente! Te contactaremos pronto.';
+            formMessage.classList.remove('hidden');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.classList.add('hidden');
+            }, 5000);
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('shadow-xl');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9682005911eea9d7',t:'MTc1NDAxNjM0Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JaviTec - Soluciones Tecnológicas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center p-1">
+                        <img src="https://drive.google.com/uc?export=view&id=1I9DVCQXk6nwdFnyCUSpRMkXkKSHyT98p" alt="JaviTec Logo" class="w-full h-full object-contain">
+                    </div>
+                    <h1 class="text-2xl font-bold">JaviTec</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#inicio" class="hover:text-blue-200 transition-colors">Inicio</a>
+                    <a href="#servicios" class="hover:text-blue-200 transition-colors">Servicios</a>
+                    <a href="#nosotros" class="hover:text-blue-200 transition-colors">Nosotros</a>
+                    <a href="#contacto" class="hover:text-blue-200 transition-colors">Contacto</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
+                <a href="#inicio" class="block py-2 hover:text-blue-200">Inicio</a>
+                <a href="#servicios" class="block py-2 hover:text-blue-200">Servicios</a>
+                <a href="#nosotros" class="block py-2 hover:text-blue-200">Nosotros</a>
+                <a href="#contacto" class="block py-2 hover:text-blue-200">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-6">Especialistas en Sistemas Operativos</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">En JaviTec nos especializamos en instalación de sistemas operativos, activación de Windows y Office, instalación de drivers y programas, además de reseteo de impresoras. Damos nueva vida a tu computadora con servicios profesionales en Quito y Santo Domingo de los Tsáchilas.</p>
+            <button onclick="document.getElementById('contacto').scrollIntoView({behavior: 'smooth'})" class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors shadow-lg">
+                Comenzar Proyecto
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-white mb-4">Nuestros Servicios</h3>
+                <p class="text-white max-w-2xl mx-auto">Especialistas en instalación de sistemas operativos, activación de Windows y Office, instalación de drivers y programas, además de reseteo de impresoras. Servicios profesionales para tu PC.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">💿</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Instalación de Sistemas Operativos</h4>
+                    <p class="text-gray-600 mb-4">Instalación profesional de sistemas operativos Windows con configuración completa y optimización del rendimiento.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Windows 8.1, 10 y 11</li>
+                        <li>• Instalación limpia</li>
+                        <li>• Configuración inicial</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🔑</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Activación de Windows</h4>
+                    <p class="text-gray-600 mb-4">Activación legítima de Windows 8.1, 10 y 11 con licencias originales para garantizar el funcionamiento completo.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Windows 8.1, 10 y 11</li>
+                        <li>• Activación permanente</li>
+                        <li>• Licencias originales</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-orange-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">📄</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Activación de Office</h4>
+                    <p class="text-gray-600 mb-4">Activación completa de Microsoft Office para que puedas usar Word, Excel, PowerPoint y todas las aplicaciones.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Office 2016, 2019, 2021</li>
+                        <li>• Office 365</li>
+                        <li>• Activación permanente</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛡</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Instalación de Drivers y Programas</h4>
+                    <p class="text-gray-600 mb-4">Instalación completa de controladores y programas esenciales para que tu PC funcione perfectamente.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Drivers actualizados</li>
+                        <li>• Programas esenciales</li>
+                        <li>• Configuración optimizada</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🖨</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Reseteo de Impresoras</h4>
+                    <p class="text-gray-600 mb-4">Solucionamos problemas de impresoras mediante reseteo y configuración para que vuelvan a funcionar correctamente.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Reset de contadores</li>
+                        <li>• Configuración de red</li>
+                        <li>• Solución de errores</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛠</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Soporte Técnico Completo</h4>
+                    <p class="text-gray-600 mb-4">Ofrecemos soporte técnico integral para resolver cualquier problema con tu sistema operativo o programas.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Asistencia técnica</li>
+                        <li>• Resolución de problemas</li>
+                        <li>• Garantía de servicio</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="py-20 bg-gradient-to-l from-orange-400 via-pink-500 to-red-500">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-4xl font-bold text-white mb-6">Sobre JaviTec</h3>
+                    <p class="text-white mb-6 text-lg">Somos especialistas en sistemas operativos Windows con años de experiencia en instalaciones y activaciones. Nos dedicamos a dar nueva vida a tu computadora con servicios profesionales y confiables.</p>
+                    <p class="text-white mb-8">Nuestro compromiso es brindar un servicio de calidad, utilizando únicamente licencias originales y garantizando el correcto funcionamiento de tu sistema operativo Windows 8.1, 10 y 11.</p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-yellow-300 mb-2">200+</div>
+                            <div class="text-white">PCs Reparadas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-yellow-300 mb-2">100%</div>
+                            <div class="text-white">Activaciones Exitosas</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">¿Por qué elegir JaviTec?</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Experiencia Comprobada</h5>
+                                <p class="text-gray-600 text-sm">Años de experiencia en el desarrollo de soluciones tecnológicas exitosas.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Tecnología de Vanguardia</h5>
+                                <p class="text-gray-600 text-sm">Utilizamos las últimas tecnologías y mejores prácticas del mercado.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Soporte Personalizado</h5>
+                                <p class="text-gray-600 text-sm">Atención personalizada y soporte continuo para todos nuestros clientes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-gradient-to-br from-purple-600 via-blue-600 to-teal-500">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-white mb-4">Contáctanos</h3>
+                <p class="text-white max-w-2xl mx-auto">¿Tienes un proyecto en mente? Nos encantaría escuchar sobre tu idea y ayudarte a hacerla realidad.</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">Envíanos un mensaje</h4>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Nombre completo</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Tu nombre completo">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="tu@email.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Servicio de interés</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                                <option>Selecciona un servicio</option>
+                                <option>Instalación de Sistemas Operativos</option>
+                                <option>Activación de Windows</option>
+                                <option>Activación de Office</option>
+                                <option>Instalación de Drivers y Programas</option>
+                                <option>Reseteo de Impresoras</option>
+                                <option>Soporte Técnico Completo</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Mensaje</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full gradient-bg text-white py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity">
+                            Enviar Mensaje
+                        </button>
+                        
+                        <div id="formMessage" class="hidden p-4 rounded-lg text-center"></div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-6 text-white">Información de contacto</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📧</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Email</h5>
+                                    <p class="text-gray-200">contacto@javitec.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📱</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">WhatsApp</h5>
+                                    <p class="text-gray-200">0984086372</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📍</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Ubicación</h5>
+                                    <p class="text-gray-200">Quito y Santo Domingo de los Tsáchilas, Ecuador</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-purple-500 to-blue-600 p-8 rounded-xl text-white">
+                        <h4 class="text-xl font-semibold mb-4">¿Listo para comenzar?</h4>
+                        <p class="mb-6">Contáctanos por WhatsApp para una consulta gratuita y descubre cómo podemos ayudarte.</p>
+                        <div class="space-y-3">
+                            <a href="https://wa.me/593984086372?text=Hola%20JaviTec,%20me%20interesa%20conocer%20más%20sobre%20sus%20servicios" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors inline-flex items-center space-x-2">
+                                <span>📱</span>
+                                <span>Contactar por WhatsApp</span>
+                            </a>
+                            <button onclick="document.getElementById('contactForm').scrollIntoView({behavior: 'smooth'})" class="bg-white text-purple-600 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition-colors block w-full">
+                                O llenar formulario
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 via-purple-900 to-violet-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center p-1">
+                            <img src="https://drive.google.com/uc?export=view&id=1I9DVCQXk6nwdFnyCUSpRMkXkKSHyT98p" alt="JaviTec Logo" class="w-full h-full object-contain">
+                        </div>
+                        <h5 class="text-xl font-bold">JaviTec</h5>
+                    </div>
+                    <p class="text-gray-400">Transformando ideas en realidad digital con soluciones tecnológicas innovadoras.</p>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Servicios</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Instalación de SO</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Activación Windows</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Activación Office</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Reseteo Impresoras</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Contacto</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>contacto@javitec.com</li>
+                        <li>WhatsApp: 0984086372</li>
+                        <li>Quito y Santo Domingo, Ecuador</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 JaviTec. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu if open
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formMessage = document.getElementById('formMessage');
+            formMessage.className = 'p-4 rounded-lg text-center bg-green-100 text-green-800';
+            formMessage.textContent = '¡Mensaje enviado exitosamente! Te contactaremos pronto.';
+            formMessage.classList.remove('hidden');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.classList.add('hidden');
+            }, 5000);
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('shadow-xl');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9682005911eea9d7',t:'MTc1NDAxNjM0Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JaviTec - Soluciones Tecnológicas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center p-1">
+                        <img src="https://drive.google.com/uc?export=view&id=1I9DVCQXk6nwdFnyCUSpRMkXkKSHyT98p" alt="JaviTec Logo" class="w-full h-full object-contain">
+                    </div>
+                    <h1 class="text-2xl font-bold">JaviTec</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#inicio" class="hover:text-blue-200 transition-colors">Inicio</a>
+                    <a href="#servicios" class="hover:text-blue-200 transition-colors">Servicios</a>
+                    <a href="#nosotros" class="hover:text-blue-200 transition-colors">Nosotros</a>
+                    <a href="#contacto" class="hover:text-blue-200 transition-colors">Contacto</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
+                <a href="#inicio" class="block py-2 hover:text-blue-200">Inicio</a>
+                <a href="#servicios" class="block py-2 hover:text-blue-200">Servicios</a>
+                <a href="#nosotros" class="block py-2 hover:text-blue-200">Nosotros</a>
+                <a href="#contacto" class="block py-2 hover:text-blue-200">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-6">Especialistas en Sistemas Operativos</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">En JaviTec nos especializamos en instalación de sistemas operativos, activación de Windows y Office, instalación de drivers y programas, además de reseteo de impresoras. Damos nueva vida a tu computadora con servicios profesionales en Quito y Santo Domingo de los Tsáchilas.</p>
+            <button onclick="document.getElementById('contacto').scrollIntoView({behavior: 'smooth'})" class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors shadow-lg">
+                Comenzar Proyecto
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-white mb-4">Nuestros Servicios</h3>
+                <p class="text-white max-w-2xl mx-auto">Especialistas en instalación de sistemas operativos, activación de Windows y Office, instalación de drivers y programas, además de reseteo de impresoras. Servicios profesionales para tu PC.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">💿</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Instalación de Sistemas Operativos</h4>
+                    <p class="text-gray-600 mb-4">Instalación profesional de sistemas operativos Windows con configuración completa y optimización del rendimiento.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Windows 8.1, 10 y 11</li>
+                        <li>• Instalación limpia</li>
+                        <li>• Configuración inicial</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🔑</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Activación de Windows</h4>
+                    <p class="text-gray-600 mb-4">Activación legítima de Windows 8.1, 10 y 11 con licencias originales para garantizar el funcionamiento completo.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Windows 8.1, 10 y 11</li>
+                        <li>• Activación permanente</li>
+                        <li>• Licencias originales</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-orange-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">📄</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Activación de Office</h4>
+                    <p class="text-gray-600 mb-4">Activación completa de Microsoft Office para que puedas usar Word, Excel, PowerPoint y todas las aplicaciones.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Office 2016, 2019, 2021</li>
+                        <li>• Office 365</li>
+                        <li>• Activación permanente</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛡</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Instalación de Drivers y Programas</h4>
+                    <p class="text-gray-600 mb-4">Instalación completa de controladores y programas esenciales para que tu PC funcione perfectamente.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Drivers actualizados</li>
+                        <li>• Programas esenciales</li>
+                        <li>• Configuración optimizada</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🖨</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Reseteo de Impresoras</h4>
+                    <p class="text-gray-600 mb-4">Solucionamos problemas de impresoras mediante reseteo y configuración para que vuelvan a funcionar correctamente.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Reset de contadores</li>
+                        <li>• Configuración de red</li>
+                        <li>• Solución de errores</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛠</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Soporte Técnico Completo</h4>
+                    <p class="text-gray-600 mb-4">Ofrecemos soporte técnico integral para resolver cualquier problema con tu sistema operativo o programas.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Asistencia técnica</li>
+                        <li>• Resolución de problemas</li>
+                        <li>• Garantía de servicio</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="py-20 bg-gradient-to-l from-orange-400 via-pink-500 to-red-500">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-4xl font-bold text-white mb-6">Sobre JaviTec</h3>
+                    <p class="text-white mb-6 text-lg">Somos especialistas en sistemas operativos Windows con años de experiencia en instalaciones y activaciones. Nos dedicamos a dar nueva vida a tu computadora con servicios profesionales y confiables.</p>
+                    <p class="text-white mb-8">Nuestro compromiso es brindar un servicio de calidad, utilizando únicamente licencias originales y garantizando el correcto funcionamiento de tu sistema operativo Windows 8.1, 10 y 11.</p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-yellow-300 mb-2">200+</div>
+                            <div class="text-white">PCs Reparadas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-yellow-300 mb-2">100%</div>
+                            <div class="text-white">Activaciones Exitosas</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">¿Por qué elegir JaviTec?</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Experiencia Comprobada</h5>
+                                <p class="text-gray-600 text-sm">Años de experiencia en el desarrollo de soluciones tecnológicas exitosas.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Tecnología de Vanguardia</h5>
+                                <p class="text-gray-600 text-sm">Utilizamos las últimas tecnologías y mejores prácticas del mercado.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Soporte Personalizado</h5>
+                                <p class="text-gray-600 text-sm">Atención personalizada y soporte continuo para todos nuestros clientes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-gradient-to-br from-purple-600 via-blue-600 to-teal-500">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-white mb-4">Contáctanos</h3>
+                <p class="text-white max-w-2xl mx-auto">¿Tienes un proyecto en mente? Nos encantaría escuchar sobre tu idea y ayudarte a hacerla realidad.</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">Envíanos un mensaje</h4>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Nombre completo</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Tu nombre completo">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="tu@email.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Servicio de interés</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                                <option>Selecciona un servicio</option>
+                                <option>Instalación de Sistemas Operativos</option>
+                                <option>Activación de Windows</option>
+                                <option>Activación de Office</option>
+                                <option>Instalación de Drivers y Programas</option>
+                                <option>Reseteo de Impresoras</option>
+                                <option>Soporte Técnico Completo</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Mensaje</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full gradient-bg text-white py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity">
+                            Enviar Mensaje
+                        </button>
+                        
+                        <div id="formMessage" class="hidden p-4 rounded-lg text-center"></div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-6 text-white">Información de contacto</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📧</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Email</h5>
+                                    <p class="text-gray-200">contacto@javitec.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📱</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">WhatsApp</h5>
+                                    <p class="text-gray-200">0984086372</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📍</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Ubicación</h5>
+                                    <p class="text-gray-200">Quito y Santo Domingo de los Tsáchilas, Ecuador</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-purple-500 to-blue-600 p-8 rounded-xl text-white">
+                        <h4 class="text-xl font-semibold mb-4">¿Listo para comenzar?</h4>
+                        <p class="mb-6">Contáctanos por WhatsApp para una consulta gratuita y descubre cómo podemos ayudarte.</p>
+                        <div class="space-y-3">
+                            <a href="https://wa.me/593984086372?text=Hola%20JaviTec,%20me%20interesa%20conocer%20más%20sobre%20sus%20servicios" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors inline-flex items-center space-x-2">
+                                <span>📱</span>
+                                <span>Contactar por WhatsApp</span>
+                            </a>
+                            <button onclick="document.getElementById('contactForm').scrollIntoView({behavior: 'smooth'})" class="bg-white text-purple-600 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition-colors block w-full">
+                                O llenar formulario
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 via-purple-900 to-violet-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center p-1">
+                            <img src="https://drive.google.com/uc?export=view&id=1I9DVCQXk6nwdFnyCUSpRMkXkKSHyT98p" alt="JaviTec Logo" class="w-full h-full object-contain">
+                        </div>
+                        <h5 class="text-xl font-bold">JaviTec</h5>
+                    </div>
+                    <p class="text-gray-400">Transformando ideas en realidad digital con soluciones tecnológicas innovadoras.</p>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Servicios</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Instalación de SO</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Activación Windows</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Activación Office</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Reseteo Impresoras</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Contacto</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>contacto@javitec.com</li>
+                        <li>WhatsApp: 0984086372</li>
+                        <li>Quito y Santo Domingo, Ecuador</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 JaviTec. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu if open
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formMessage = document.getElementById('formMessage');
+            formMessage.className = 'p-4 rounded-lg text-center bg-green-100 text-green-800';
+            formMessage.textContent = '¡Mensaje enviado exitosamente! Te contactaremos pronto.';
+            formMessage.classList.remove('hidden');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.classList.add('hidden');
+            }, 5000);
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('shadow-xl');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9682005911eea9d7',t:'MTc1NDAxNjM0Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JaviTec - Soluciones Tecnológicas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center p-1">
+                        <img src="https://drive.google.com/uc?export=view&id=1I9DVCQXk6nwdFnyCUSpRMkXkKSHyT98p" alt="JaviTec Logo" class="w-full h-full object-contain">
+                    </div>
+                    <h1 class="text-2xl font-bold">JaviTec</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#inicio" class="hover:text-blue-200 transition-colors">Inicio</a>
+                    <a href="#servicios" class="hover:text-blue-200 transition-colors">Servicios</a>
+                    <a href="#nosotros" class="hover:text-blue-200 transition-colors">Nosotros</a>
+                    <a href="#contacto" class="hover:text-blue-200 transition-colors">Contacto</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
+                <a href="#inicio" class="block py-2 hover:text-blue-200">Inicio</a>
+                <a href="#servicios" class="block py-2 hover:text-blue-200">Servicios</a>
+                <a href="#nosotros" class="block py-2 hover:text-blue-200">Nosotros</a>
+                <a href="#contacto" class="block py-2 hover:text-blue-200">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-6">Especialistas en Sistemas Operativos</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">En JaviTec nos especializamos en instalación de sistemas operativos, activación de Windows y Office, instalación de drivers y programas, además de reseteo de impresoras. Damos nueva vida a tu computadora con servicios profesionales en Quito y Santo Domingo de los Tsáchilas.</p>
+            <button onclick="document.getElementById('contacto').scrollIntoView({behavior: 'smooth'})" class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors shadow-lg">
+                Comenzar Proyecto
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-white mb-4">Nuestros Servicios</h3>
+                <p class="text-white max-w-2xl mx-auto">Especialistas en instalación de sistemas operativos, activación de Windows y Office, instalación de drivers y programas, además de reseteo de impresoras. Servicios profesionales para tu PC.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">💿</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Instalación de Sistemas Operativos</h4>
+                    <p class="text-gray-600 mb-4">Instalación profesional de sistemas operativos Windows con configuración completa y optimización del rendimiento.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Windows 8.1, 10 y 11</li>
+                        <li>• Instalación limpia</li>
+                        <li>• Configuración inicial</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🔑</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Activación de Windows</h4>
+                    <p class="text-gray-600 mb-4">Activación legítima de Windows 8.1, 10 y 11 con licencias originales para garantizar el funcionamiento completo.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Windows 8.1, 10 y 11</li>
+                        <li>• Activación permanente</li>
+                        <li>• Licencias originales</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-orange-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">📄</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Activación de Office</h4>
+                    <p class="text-gray-600 mb-4">Activación completa de Microsoft Office para que puedas usar Word, Excel, PowerPoint y todas las aplicaciones.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Office 2016, 2019, 2021</li>
+                        <li>• Office 365</li>
+                        <li>• Activación permanente</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛡</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Instalación de Drivers y Programas</h4>
+                    <p class="text-gray-600 mb-4">Instalación completa de controladores y programas esenciales para que tu PC funcione perfectamente.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Drivers actualizados</li>
+                        <li>• Programas esenciales</li>
+                        <li>• Configuración optimizada</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🖨</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Reseteo de Impresoras</h4>
+                    <p class="text-gray-600 mb-4">Solucionamos problemas de impresoras mediante reseteo y configuración para que vuelvan a funcionar correctamente.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Reset de contadores</li>
+                        <li>• Configuración de red</li>
+                        <li>• Solución de errores</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover border border-gray-100">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛠</span>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">Soporte Técnico Completo</h4>
+                    <p class="text-gray-600 mb-4">Ofrecemos soporte técnico integral para resolver cualquier problema con tu sistema operativo o programas.</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Asistencia técnica</li>
+                        <li>• Resolución de problemas</li>
+                        <li>• Garantía de servicio</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="py-20 bg-gradient-to-l from-orange-400 via-pink-500 to-red-500">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-4xl font-bold text-white mb-6">Sobre JaviTec</h3>
+                    <p class="text-white mb-6 text-lg">Somos especialistas en sistemas operativos Windows con años de experiencia en instalaciones y activaciones. Nos dedicamos a dar nueva vida a tu computadora con servicios profesionales y confiables.</p>
+                    <p class="text-white mb-8">Nuestro compromiso es brindar un servicio de calidad, utilizando únicamente licencias originales y garantizando el correcto funcionamiento de tu sistema operativo Windows 8.1, 10 y 11.</p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-yellow-300 mb-2">200+</div>
+                            <div class="text-white">PCs Reparadas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-yellow-300 mb-2">100%</div>
+                            <div class="text-white">Activaciones Exitosas</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">¿Por qué elegir JaviTec?</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Experiencia Comprobada</h5>
+                                <p class="text-gray-600 text-sm">Años de experiencia en el desarrollo de soluciones tecnológicas exitosas.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Tecnología de Vanguardia</h5>
+                                <p class="text-gray-600 text-sm">Utilizamos las últimas tecnologías y mejores prácticas del mercado.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Soporte Personalizado</h5>
+                                <p class="text-gray-600 text-sm">Atención personalizada y soporte continuo para todos nuestros clientes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-gradient-to-br from-purple-600 via-blue-600 to-teal-500">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-white mb-4">Contáctanos</h3>
+                <p class="text-white max-w-2xl mx-auto">¿Tienes un proyecto en mente? Nos encantaría escuchar sobre tu idea y ayudarte a hacerla realidad.</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">Envíanos un mensaje</h4>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Nombre completo</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Tu nombre completo">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="tu@email.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Servicio de interés</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                                <option>Selecciona un servicio</option>
+                                <option>Instalación de Sistemas Operativos</option>
+                                <option>Activación de Windows</option>
+                                <option>Activación de Office</option>
+                                <option>Instalación de Drivers y Programas</option>
+                                <option>Reseteo de Impresoras</option>
+                                <option>Soporte Técnico Completo</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Mensaje</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full gradient-bg text-white py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity">
+                            Enviar Mensaje
+                        </button>
+                        
+                        <div id="formMessage" class="hidden p-4 rounded-lg text-center"></div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-6 text-white">Información de contacto</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📧</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Email</h5>
+                                    <p class="text-gray-200">contacto@javitec.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📱</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">WhatsApp</h5>
+                                    <p class="text-gray-200">0984086372</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                                    <span class="text-xl">📍</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-white">Ubicación</h5>
+                                    <p class="text-gray-200">Quito y Santo Domingo de los Tsáchilas, Ecuador</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-purple-500 to-blue-600 p-8 rounded-xl text-white">
+                        <h4 class="text-xl font-semibold mb-4">¿Listo para comenzar?</h4>
+                        <p class="mb-6">Contáctanos por WhatsApp para una consulta gratuita y descubre cómo podemos ayudarte.</p>
+                        <div class="space-y-3">
+                            <a href="https://wa.me/593984086372?text=Hola%20JaviTec,%20me%20interesa%20conocer%20más%20sobre%20sus%20servicios" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors inline-flex items-center space-x-2">
+                                <span>📱</span>
+                                <span>Contactar por WhatsApp</span>
+                            </a>
+                            <button onclick="document.getElementById('contactForm').scrollIntoView({behavior: 'smooth'})" class="bg-white text-purple-600 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition-colors block w-full">
+                                O llenar formulario
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 via-purple-900 to-violet-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center p-1">
+                            <img src="https://drive.google.com/uc?export=view&id=1I9DVCQXk6nwdFnyCUSpRMkXkKSHyT98p" alt="JaviTec Logo" class="w-full h-full object-contain">
+                        </div>
+                        <h5 class="text-xl font-bold">JaviTec</h5>
+                    </div>
+                    <p class="text-gray-400">Transformando ideas en realidad digital con soluciones tecnológicas innovadoras.</p>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Servicios</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Instalación de SO</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Activación Windows</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Activación Office</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Reseteo Impresoras</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Contacto</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>contacto@javitec.com</li>
+                        <li>WhatsApp: 0984086372</li>
+                        <li>Quito y Santo Domingo, Ecuador</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 JaviTec. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu if open
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formMessage = document.getElementById('formMessage');
+            formMessage.className = 'p-4 rounded-lg text-center bg-green-100 text-green-800';
+            formMessage.textContent = '¡Mensaje enviado exitosamente! Te contactaremos pronto.';
+            formMessage.classList.remove('hidden');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.classList.add('hidden');
+            }, 5000);
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('shadow-xl');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9682005911eea9d7',t:'MTc1NDAxNjM0Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
